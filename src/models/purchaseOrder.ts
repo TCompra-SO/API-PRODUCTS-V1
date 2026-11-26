@@ -15,7 +15,6 @@ const PurchaseOrderSchema = new Schema<PurchaseOrderI>({
   numOrder: {
     type: Number,
     required: true,
-    // unique: true,
   },
   type: {
     type: Number,

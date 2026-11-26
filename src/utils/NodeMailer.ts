@@ -2,12 +2,14 @@ import nodemailer from "nodemailer";
 import { PurchaseOrderI } from "../interfaces/purchaseOrder.interface";
 import { OrderPurchaseTemplate } from "./OrderPurchaseTemplate";
 import { PurchaseOrderService } from "../services/purchaseOrderService";
+import { requestPurchaseOrderPdf } from "./pdfServiceClient";
 export const sendEmailPurchaseOrder = async (
   data: Omit<PurchaseOrderI, "uid">,
   emailUser: string,
 ) => {
   const html = await OrderPurchaseTemplate(data);
-  const pdfBuffer = await PurchaseOrderService.createPDF(html);
+  //const pdfBuffer = await PurchaseOrderService.createPDF(html);
+  const pdfBuffer = await requestPurchaseOrderPdf(data);
   /*
   const transporter = nodemailer.createTransport({
     service: "gmail",

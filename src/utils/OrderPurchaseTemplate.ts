@@ -28,16 +28,16 @@ export const OrderPurchaseTemplate = async (
       <table align="center" width="100%" style="max-width:800px" cellpadding="0" cellspacing="0">
       <tbody>
           <tr>
-              <td style="background:#510839;padding:30px;text-align:center;border-radius:1rem 1rem 0 0">
+              <td style="background:#510839;padding:20px;text-align:center;">
                   <img src="https://res.cloudinary.com/dlxlveta2/image/upload/v1732549505/logo-white_qbdapd.png" alt="Logo Tcompra.com" height="80px" class="CToWUd" data-bit="iit" jslog="138226; u014N:xr6bB; 53:WzAsMl0.">
               </td>
           </tr>
           <tr>
-              <td style="background:#f7e9f1;color:#510839;padding:30px;text-align:center">
+              <td style="background:#f7e9f1;color:#510839;padding:20px;text-align:center">
                   <img src="https://res.cloudinary.com/dlxlveta2/image/upload/v1732549506/orden-compra_qgnmwz.png" style="width:44px" class="CToWUd" data-bit="iit" jslog="138226; u014N:xr6bB; 53:WzAsMl0.">
                   
-                    <h1 style="margin:0;font-size:30px;line-height:1">Orden de Compra</h1>
-                    <h1 style="margin:0;font-size:30px;line-height:1">Nro: ${data.numOrder}</h1>
+                    <h1 style="margin:0;font-size:24px;line-height:1">Orden de Compra</h1>
+                    <h1 style="margin:0;font-size:24px;line-height:1">Nro: ${data.numOrder}</h1>
                   
               </td>
           </tr>
@@ -196,7 +196,7 @@ export const OrderPurchaseTemplate = async (
               </td>
           </tr>
           <tr>
-              <td align="center" style="background:#bc1373;color:#fff;padding:30px;border-radius:0 0 1rem 1rem">
+              <td align="center" style="background:#bc1373;color:#fff;padding:20px;">
                   <table style="margin-bottom:10px" cellpadding="0" cellspacing="0">
                       <tbody><tr>
                           <td style="padding:0 3px" align="center"><a href="https://www.facebook.com/Tcompra/" style="text-decoration:none" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://www.facebook.com/Tcompra/&amp;source=gmail&amp;ust=1731553330892000&amp;usg=AOvVaw0Zm5AMfpCEE80R6jOMkgq8"><div style="background:#fff;border-radius:50px;color:#bc1373;line-height:0;padding:10px"><img src="https://res.cloudinary.com/dlxlveta2/image/upload/v1732549504/facebook_nmomk4.png" height="15" class="CToWUd" data-bit="iit" jslog="138226; u014N:xr6bB; 53:WzAsMl0."></div></a></td>

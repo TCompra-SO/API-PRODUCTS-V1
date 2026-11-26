@@ -19,6 +19,8 @@ import { OrderType, TypeEntity, TypeUser } from "../utils/Types";
 import Fuse from "fuse.js";
 import { PipelineStage, SortOrder } from "mongoose";
 import mongoose from "mongoose";
+import { requestPurchaseOrderPdf } from "../utils/pdfServiceClient";
+
 let API_USER = process.env.API_USER + "/v1/";
 export class PurchaseOrderService {
   static CreatePurchaseOrder = async (
@@ -908,7 +910,8 @@ export class PurchaseOrderService {
       }
 
       const html = await OrderPurchaseTemplate(data.data[0]);
-      const pdfBuffer = await this.createPDF(html);
+      //const pdfBuffer = await this.createPDF(html);
+      const pdfBuffer = await requestPurchaseOrderPdf(data.data[0]);
 
       return {
         success: true,
